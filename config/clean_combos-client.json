@@ -1,0 +1,13 @@
+{
+  "firstPersonArms": false,
+  "idleStances": true,
+  "hitSparks": 1.0,
+  "hitFlash": true,
+  "lungeDust": 1.0,
+  "groundImpacts": 1.0,
+  "terrainStrikes": 1.0,
+  "critMarkers": true,
+  "afterimages": true,
+  "hitMaterials": true,
+  "enchantEffects": true
+}

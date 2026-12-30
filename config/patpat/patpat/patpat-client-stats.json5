@@ -1,0 +1,52 @@
+{
+  "totalPatsCounter": {
+    "pats": 404
+  },
+  "entities": {
+    "goblintraders:vein_goblin_trader": {
+      "pats": 3
+    },
+    "tombstone:spectral_wolf": {
+      "pats": 73
+    },
+    "minecraft:player": {
+      "pats": 180
+    },
+    "crittersandcompanions:ladybug": {
+      "pats": 17
+    },
+    "vampirism:vampire_imob": {
+      "pats": 2
+    },
+    "skywyrms:ember_wyrm": {
+      "pats": 4
+    },
+    "vampirism:hunter_trainer": {
+      "pats": 3
+    },
+    "mca:female_villager": {
+      "pats": 3
+    },
+    "skywyrms:thorn_wyrm": {
+      "pats": 6
+    },
+    "minecraft:iron_golem": {
+      "pats": 6
+    },
+    "minecraft:sheep": {
+      "pats": 3
+    },
+    "touhou_little_maid:maid": {
+      "pats": 78
+    },
+    "skywyrms:frost_wyrm": {
+      "pats": 1
+    },
+    "minecraft:cow": {
+      "pats": 3
+    },
+    "minecraft:bee": {
+      "pats": 7
+    }
+  }
+}

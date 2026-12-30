@@ -1,0 +1,415 @@
+[
+  {
+    "name": "Deepslate Calorite Ore",
+    "blockName": "ad_astra:deepslate_calorite_ore",
+    "order": 42,
+    "color": 15180638,
+    "drawing": false
+  },
+  {
+    "name": "Glacio Coal Ore",
+    "blockName": "ad_astra:glacio_coal_ore",
+    "order": 44,
+    "color": 11795589,
+    "drawing": false
+  },
+  {
+    "name": "Moon Ice Shard Ore",
+    "blockName": "ad_astra:moon_ice_shard_ore",
+    "order": 30,
+    "color": 526555,
+    "drawing": false
+  },
+  {
+    "name": "Mena de uranio",
+    "blockName": "createnuclear:uranium_ore",
+    "order": 22,
+    "color": 10315299,
+    "drawing": false
+  },
+  {
+    "name": "Mena de plomo de pizarra profunda",
+    "blockName": "createnuclear:deepslate_lead_ore",
+    "order": 20,
+    "color": 9709842,
+    "drawing": false
+  },
+  {
+    "name": "Cofre de Botín",
+    "blockName": "lootr:lootr_chest",
+    "order": 57,
+    "color": 42495,
+    "drawing": true
+  },
+  {
+    "name": "Mena de carbón de pizarra profunda",
+    "blockName": "minecraft:deepslate_coal_ore",
+    "order": 5,
+    "color": 7257090,
+    "drawing": false
+  },
+  {
+    "name": "Mena de carbón",
+    "blockName": "minecraft:coal_ore",
+    "order": 4,
+    "color": 4872307,
+    "drawing": false
+  },
+  {
+    "name": "Venus Gold Ore",
+    "blockName": "ad_astra:venus_gold_ore",
+    "order": 39,
+    "color": 3554775,
+    "drawing": false
+  },
+  {
+    "name": "Mena de plomo",
+    "blockName": "createnuclear:lead_ore",
+    "order": 23,
+    "color": 6598657,
+    "drawing": false
+  },
+  {
+    "name": "Mena de nitrato",
+    "blockName": "createnuclear:nitrate_ore",
+    "order": 25,
+    "color": 14494900,
+    "drawing": false
+  },
+  {
+    "name": "Mena de cinc de pizarra profunda",
+    "blockName": "create:deepslate_zinc_ore",
+    "order": 49,
+    "color": 9369905,
+    "drawing": false
+  },
+  {
+    "name": "Mena de redstone de pizarra profunda",
+    "blockName": "minecraft:deepslate_redstone_ore",
+    "order": 12,
+    "color": 13099702,
+    "drawing": false
+  },
+  {
+    "name": "Deepslate Ice Shard Ore",
+    "blockName": "ad_astra:deepslate_ice_shard_ore",
+    "order": 31,
+    "color": 15552790,
+    "drawing": false
+  },
+  {
+    "name": "Deepslate Ostrum Ore",
+    "blockName": "ad_astra:deepslate_ostrum_ore",
+    "order": 35,
+    "color": 1496637,
+    "drawing": false
+  },
+  {
+    "name": "Mena de oro del Nether",
+    "blockName": "minecraft:nether_gold_ore",
+    "order": 6,
+    "color": 2607609,
+    "drawing": false
+  },
+  {
+    "name": "Mena de diamante",
+    "blockName": "minecraft:diamond_ore",
+    "order": 9,
+    "color": 582006,
+    "drawing": false
+  },
+  {
+    "name": "Mena de hierro de pizarra profunda",
+    "blockName": "minecraft:deepslate_iron_ore",
+    "order": 3,
+    "color": 9789772,
+    "drawing": false
+  },
+  {
+    "name": "Moon Desh Ore",
+    "blockName": "ad_astra:moon_desh_ore",
+    "order": 27,
+    "color": 2315499,
+    "drawing": false
+  },
+  {
+    "name": "Mithril Ore",
+    "blockName": "irons_spellbooks:mithril_ore",
+    "order": 52,
+    "color": 12139485,
+    "drawing": false
+  },
+  {
+    "name": "Deepslate Desh Ore",
+    "blockName": "ad_astra:deepslate_desh_ore",
+    "order": 28,
+    "color": 5104534,
+    "drawing": false
+  },
+  {
+    "name": "Mena de cobre de pizarra profunda",
+    "blockName": "minecraft:deepslate_copper_ore",
+    "order": 18,
+    "color": 16178130,
+    "drawing": false
+  },
+  {
+    "name": "Mena de esmeralda de pizarra profunda",
+    "blockName": "minecraft:deepslate_emerald_ore",
+    "order": 14,
+    "color": 3749665,
+    "drawing": false
+  },
+  {
+    "name": "Mars Ostrum Ore",
+    "blockName": "ad_astra:mars_ostrum_ore",
+    "order": 34,
+    "color": 1275262,
+    "drawing": false
+  },
+  {
+    "name": "Mena de esmeralda",
+    "blockName": "minecraft:emerald_ore",
+    "order": 13,
+    "color": 15243696,
+    "drawing": false
+  },
+  {
+    "name": "Andesita",
+    "blockName": "minecraft:andesite",
+    "order": 59,
+    "color": 65280,
+    "drawing": false
+  },
+  {
+    "name": "Mena de torio de pizarra profunda",
+    "blockName": "createnuclear:deepslate_thorium_ore",
+    "order": 21,
+    "color": 6626626,
+    "drawing": false
+  },
+  {
+    "name": "Venus Coal Ore",
+    "blockName": "ad_astra:venus_coal_ore",
+    "order": 38,
+    "color": 3585948,
+    "drawing": false
+  },
+  {
+    "name": "Mena de oro de pizarra profunda",
+    "blockName": "minecraft:deepslate_gold_ore",
+    "order": 1,
+    "color": 3037232,
+    "drawing": false
+  },
+  {
+    "name": "Deepslate Platinum Ore",
+    "blockName": "createpropulsion:deepslate_platinum_ore",
+    "order": 51,
+    "color": 10277645,
+    "drawing": false
+  },
+  {
+    "name": "Mena de nitrato de pizarra profunda",
+    "blockName": "createnuclear:deepslate_nitrate_ore",
+    "order": 26,
+    "color": 16613873,
+    "drawing": false
+  },
+  {
+    "name": "Mena de lapislázuli",
+    "blockName": "minecraft:lapis_ore",
+    "order": 7,
+    "color": 9040001,
+    "drawing": false
+  },
+  {
+    "name": "Venus Calorite Ore",
+    "blockName": "ad_astra:venus_calorite_ore",
+    "order": 41,
+    "color": 12143312,
+    "drawing": false
+  },
+  {
+    "name": "Amalgam Ore",
+    "blockName": "dimdoors:amalgam_ore",
+    "order": 55,
+    "color": 10187973,
+    "drawing": false
+  },
+  {
+    "name": "Mena de oro",
+    "blockName": "minecraft:gold_ore",
+    "order": 0,
+    "color": 6391957,
+    "drawing": false
+  },
+  {
+    "name": "Mars Iron Ore",
+    "blockName": "ad_astra:mars_iron_ore",
+    "order": 32,
+    "color": 13410037,
+    "drawing": false
+  },
+  {
+    "name": "Platinum Ore",
+    "blockName": "createpropulsion:platinum_ore",
+    "order": 50,
+    "color": 375044,
+    "drawing": false
+  },
+  {
+    "name": "Mena de uranio de pizarra profunda",
+    "blockName": "createnuclear:deepslate_uranium_ore",
+    "order": 19,
+    "color": 13245519,
+    "drawing": false
+  },
+  {
+    "name": "Escombros ancestrales",
+    "blockName": "minecraft:ancient_debris",
+    "order": 16,
+    "color": 2699616,
+    "drawing": false
+  },
+  {
+    "name": "Mena de cinc",
+    "blockName": "create:zinc_ore",
+    "order": 48,
+    "color": 8049374,
+    "drawing": false
+  },
+  {
+    "name": "Mena de hierro",
+    "blockName": "minecraft:iron_ore",
+    "order": 2,
+    "color": 10339486,
+    "drawing": false
+  },
+  {
+    "name": "Mena de redstone",
+    "blockName": "minecraft:redstone_ore",
+    "order": 11,
+    "color": 14242945,
+    "drawing": false
+  },
+  {
+    "name": "Glacio Copper Ore",
+    "blockName": "ad_astra:glacio_copper_ore",
+    "order": 45,
+    "color": 517264,
+    "drawing": false
+  },
+  {
+    "name": "Glacio Lapis Ore",
+    "blockName": "ad_astra:glacio_lapis_ore",
+    "order": 47,
+    "color": 1946850,
+    "drawing": false
+  },
+  {
+    "name": "Moon Iron Ore",
+    "blockName": "ad_astra:moon_iron_ore",
+    "order": 29,
+    "color": 13574647,
+    "drawing": false
+  },
+  {
+    "name": "Mena de torio",
+    "blockName": "createnuclear:thorium_ore",
+    "order": 24,
+    "color": 9503250,
+    "drawing": false
+  },
+  {
+    "name": "Mena de cuarzo del Nether",
+    "blockName": "minecraft:nether_quartz_ore",
+    "order": 15,
+    "color": 13211981,
+    "drawing": false
+  },
+  {
+    "name": "Santuario",
+    "blockName": "touhou_little_maid:shrine",
+    "order": 58,
+    "color": 16580863,
+    "drawing": false
+  },
+  {
+    "name": "Clod Ore",
+    "blockName": "dimdoors:clod_ore",
+    "order": 54,
+    "color": 3941181,
+    "drawing": false
+  },
+  {
+    "name": "Mena de cobre",
+    "blockName": "minecraft:copper_ore",
+    "order": 17,
+    "color": 10885790,
+    "drawing": false
+  },
+  {
+    "name": "Glacio Ice Shard Ore",
+    "blockName": "ad_astra:glacio_ice_shard_ore",
+    "order": 43,
+    "color": 6246570,
+    "drawing": false
+  },
+  {
+    "name": "Glacio Iron Ore",
+    "blockName": "ad_astra:glacio_iron_ore",
+    "order": 46,
+    "color": 15572453,
+    "drawing": false
+  },
+  {
+    "name": "Mercury Iron Ore",
+    "blockName": "ad_astra:mercury_iron_ore",
+    "order": 37,
+    "color": 5350237,
+    "drawing": false
+  },
+  {
+    "name": "Venus Diamond Ore",
+    "blockName": "ad_astra:venus_diamond_ore",
+    "order": 40,
+    "color": 12133780,
+    "drawing": false
+  },
+  {
+    "name": "Mars Ice Shard Ore",
+    "blockName": "ad_astra:mars_ice_shard_ore",
+    "order": 36,
+    "color": 10676763,
+    "drawing": false
+  },
+  {
+    "name": "Deepslate Mithril Ore",
+    "blockName": "irons_spellbooks:deepslate_mithril_ore",
+    "order": 53,
+    "color": 15670529,
+    "drawing": false
+  },
+  {
+    "name": "Mena de lapislázuli de pizarra profunda",
+    "blockName": "minecraft:deepslate_lapis_ore",
+    "order": 8,
+    "color": 6103478,
+    "drawing": false
+  },
+  {
+    "name": "Mena de diamante de pizarra profunda",
+    "blockName": "minecraft:deepslate_diamond_ore",
+    "order": 10,
+    "color": 8907493,
+    "drawing": false
+  },
+  {
+    "name": "Mars Diamond Ore",
+    "blockName": "ad_astra:mars_diamond_ore",
+    "order": 33,
+    "color": 15223123,
+    "drawing": false
+  }
+]

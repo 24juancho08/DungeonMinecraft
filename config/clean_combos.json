@@ -1,0 +1,21 @@
+{
+  "attackMoveSpeed": 0.4,
+  "comboRhythm": 1.0,
+  "attackPace": 0.8,
+  "attackSpeedBonusPercent": 25.0,
+  "comboPause": true,
+  "attackSpeedSoftCap": 2.0,
+  "attackSpeedOverCap": 0.5,
+  "hitstopTicks": 3,
+  "spearReachBonus": 1.0,
+  "attackRangeBonus": 0.5,
+  "thrustRangeBonus": 1.0,
+  "lungeStopFraction": 0.6,
+  "lungeRequiresSprint": true,
+  "twoHandedDamage": 1.25,
+  "twoHandedSpeed": 0.8,
+  "dualWieldDamage": 0.8,
+  "dualWieldSpeed": 1.25,
+  "clipOnlyAnimation": true,
+  "movesetOverrides": {}
+}

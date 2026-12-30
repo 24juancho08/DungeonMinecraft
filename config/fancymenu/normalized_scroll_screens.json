@@ -1,0 +1,6 @@
+{
+  "net.conczin.mca.client.gui.DestinyScreen": true,
+  "connect_screen": true,
+  "title_screen": true,
+  "pause_screen": true
+}
