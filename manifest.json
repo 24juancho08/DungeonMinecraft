@@ -23,12 +23,6 @@
       "size": 20292862
     },
     {
-      "path": "mods/advanced-xray-neoforge-21.0.0.jar",
-      "url": "https://raw.githubusercontent.com/24juancho08/DungeonMinecraft/main/mods/advanced-xray-neoforge-21.0.0.jar",
-      "sha256": "7311748ea1e2239e2a289d8aa64e73c6f48ac598219791f8719336dd49a7bbb6",
-      "size": 129873
-    },
-    {
       "path": "mods/AdvancementPlaques-1.21.1-neoforge-1.6.8.jar",
       "url": "https://raw.githubusercontent.com/24juancho08/DungeonMinecraft/main/mods/AdvancementPlaques-1.21.1-neoforge-1.6.8.jar",
       "sha256": "a24674330b8de59a02e0ebe4dd81fcff15d90e8c1cdcc32980d73c1cab050933",
